@@ -19,9 +19,9 @@ Seejärel käivitada käsurealt
 * `php artisan db:seed --class=CorridoreSeeder` //genereerib viie osaleja andmed ja finišikoridori sisenemise aja - ui’s ilmub tabelisse võistleja nimi ja stardinumber
 * `php artisan db:seed --class=FinishSeeder` //lisab tabelisse finišeerimise aja 
 
-Jäin hätta testandmete loomisega, andmebaasis on deklareeritud, et võistleja stardi number peab olema unikaalne, kuid kui seeder’iga mitu korda fake andmeid tabelisse genereerida, on tõenäosus, et genereeritakse kattuv stardinumber. Lisaks finišeerimisaja lisamisel, ei lisata igale reale erinevat aega. 
+Jäin hätta testandmete loomisega, andmebaasis on deklareeritud, et võistleja stardinumber ja kiibinumber peab olema unikaalne, kuid kui seeder’iga mitu korda fake andmeid tabelisse genereerida, on tõenäosus, et genereeritakse kattuvaid andmeid. Lisaks finišeerimisaja lisamisel, ei lisata igale reale erinevat aega. 
 
-Lisan ka mõned SQL laused, et rakenduse toimimist paremini demonstreerida - fail **testdata.sql**
+Lisan ka mõned SQL laused, et rakenduse toimimist paremini demonstreerida, failis **testdata.sql**
 
 Veel puudub sekundi murdosa täpsus kellaaja kuvamisel.
 
