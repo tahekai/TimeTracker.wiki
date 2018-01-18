@@ -12,8 +12,7 @@ Seejärel käivitada käsurealt
 
 * `php artisan migrate` //andmebaasitabelite loomine
 * Uues terminali aknas (olles rakenduse kaustas) käivitada` php -S localhost:8000 -t public` //service’i käivitamine, et oleks võimalik API call’e teha
-
-Seejärel avada front-endi poolelt index.html fail
+* Seejärel avada front-endi poolelt index.html fail
 
 ### Testandmete loomine käsurealt
 
